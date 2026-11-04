@@ -7,7 +7,7 @@
 ### 2. Halaman Katalog (Katalog#Katalog)
 ![Halaman Katalog](dokumentasi/katalog.png)
 
-### 3. Halaman Login Penyewa (Keranjang sewa)
+### 3. Halaman Keranjang Sewa (Keranjang sewa)
 ![Halaman Keranjang Sewa](dokumentasi/keranjangsewa.png)
 
 ### 4. Halaman Konfirmasi (Konfirmasi)
