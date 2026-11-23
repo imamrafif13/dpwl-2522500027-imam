@@ -5,7 +5,7 @@
 ![Halaman Detail Pembayaran](dokumentasi/detailpembayaran.png)
 
 ### 2.
-![Halaman Detail Verifikasi](dokumentasi/detailverfikasi.png)
+![Halaman Detail Verifikasi](dokumentasi/detailverifikasi.png)
 
 ### 3.
 ![Halaman Pembayaran Saya](dokumentasi/pembayaransaya.png)
